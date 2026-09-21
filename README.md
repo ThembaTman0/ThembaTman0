@@ -113,7 +113,7 @@ A classical computer vision pipeline, not deep learning: DAISY and HOG feature d
 
 ## Portfolio
 
-[thembangobeni.vercel.app](https://thembangobeni.vercel.app/)
+[thembangobeni.com](https://thembangobeni.com)
 
 ---
 
