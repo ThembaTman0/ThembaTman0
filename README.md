@@ -37,6 +37,8 @@ I have practical experience with transaction boundaries, message queue reliabili
 * Work daily with REST and SOAP APIs, XML/XSD and JAXB, given how much of payments messaging still runs on strict schemas
 * Containerised services using Docker for consistent deployment
 
+<sub>Public repositories do not reflect private enterprise work.</sub>
+
 ---
 
 ## Tech Stack
@@ -116,21 +118,6 @@ A classical computer vision pipeline, not deep learning: DAISY and HOG feature d
 ## Portfolio
 
 [thembangobeni.com](https://www.thembangobeni.com)
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThembaTman0&theme=black-ice&hide_border=true&background=060A0C"/>
-</p>
-
-<!-- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ThembaTman0&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThembaTman0&layout=compact&theme=react&hide_border=true&bg_color=0D1117"/>
-</p> -->
-
-<sub>Public repositories do not reflect private enterprise work.</sub>
 
 ---
 
